@@ -7,22 +7,22 @@ export default function Home() {
   return (
     <>
       <header className="sticky top-0 z-30 border-b border-primary/10 bg-cream/80 backdrop-blur-md">
-        <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-          <div className="flex items-center gap-3">
+        <nav className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 md:px-6 md:py-4">
+          <div className="flex items-center gap-2 md:gap-3">
             <Image
               src="/assets/images/Logo%20fimbi.png"
               alt="Fimbi logo"
-              width={40}
-              height={40}
-              className="rounded-xl"
+              width={32}
+              height={32}
+              className="rounded-lg md:h-10 md:w-10 md:rounded-xl"
             />
-            <span className="font-heading text-xl font-bold text-primary">
+            <span className="font-heading text-lg font-bold text-primary md:text-xl">
               Fimbi
             </span>
           </div>
           <a
             href="#beta"
-            className="rounded-2xl bg-primary px-6 py-2.5 text-sm font-bold text-white shadow-sm transition-colors hover:bg-primary-dark"
+            className="rounded-xl bg-primary px-4 py-2 text-xs font-bold text-white shadow-sm transition-colors hover:bg-primary-dark md:rounded-2xl md:px-6 md:py-2.5 md:text-sm"
           >
             Je veux ma place
           </a>
@@ -31,36 +31,36 @@ export default function Home() {
 
       <main className="flex-1">
         {/* ───── HERO ───── */}
-        <section className="relative overflow-hidden bg-cream px-6 pb-20 pt-16 md:pb-28 md:pt-24">
-          <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-secondary/20 blur-3xl" />
-          <div className="absolute -bottom-10 -left-10 h-56 w-56 rounded-full bg-accent/30 blur-3xl" />
+        <section className="relative overflow-hidden bg-cream px-4 pb-12 pt-10 md:px-6 md:pb-28 md:pt-24">
+          <div className="absolute -right-20 -top-20 h-48 w-48 rounded-full bg-secondary/20 blur-3xl md:h-72 md:w-72" />
+          <div className="absolute -bottom-10 -left-10 h-40 w-40 rounded-full bg-accent/30 blur-3xl md:h-56 md:w-56" />
 
-          <div className="relative mx-auto flex max-w-6xl flex-col items-center gap-12 lg:flex-row lg:gap-16">
+          <div className="relative mx-auto flex max-w-6xl flex-col items-center gap-8 lg:flex-row lg:gap-16">
             <div className="flex-1 text-center lg:text-left">
-              <span className="mb-4 inline-block rounded-full bg-secondary/20 px-4 py-1.5 text-sm font-semibold text-secondary-dark">
+              <span className="mb-3 inline-block rounded-full bg-secondary/20 px-3 py-1 text-xs font-semibold text-secondary-dark md:mb-4 md:px-4 md:py-1.5 md:text-sm">
                 Un espace entre nous, rien que pour nous
               </span>
-              <h1 className="mb-6 text-4xl font-bold leading-tight tracking-tight text-foreground md:text-5xl lg:text-6xl">
+              <h1 className="mb-4 text-3xl font-bold leading-tight tracking-tight text-foreground md:mb-6 md:text-5xl lg:text-6xl">
                 Retrouve ton <span className="text-primary">cercle</span>,{" "}
                 celui qui te comprend vraiment.
               </h1>
-              <p className="mb-8 max-w-lg text-lg leading-relaxed text-foreground/70 md:text-xl">
+              <p className="mb-6 text-base leading-relaxed text-foreground/70 md:mb-8 md:max-w-lg md:text-xl">
                 On a toutes eu ce moment ou on cherche une amie, un conseil,
                 une sortie... sans savoir vers qui se tourner. Fimbi, c&apos;est
                 cet endroit safe ou tu peux etre toi-meme, rencontrer des
                 femmes qui te ressemblent et tisser des liens vrais. Ici, pas de
                 jugement, pas de masque.
               </p>
-              <div className="flex flex-col items-center gap-4 sm:flex-row lg:items-start">
+              <div className="flex flex-col gap-3 sm:flex-row sm:justify-center lg:justify-start">
                 <a
                   href="#beta"
-                  className="rounded-2xl bg-primary px-8 py-4 text-lg font-bold text-white shadow-lg transition-colors hover:bg-primary-dark"
+                  className="w-full rounded-2xl bg-primary px-8 py-4 text-center text-base font-bold text-white shadow-lg transition-colors hover:bg-primary-dark sm:w-auto md:text-lg"
                 >
                   Rejoins-nous
                 </a>
                 <a
                   href="#features"
-                  className="rounded-2xl border-2 border-primary/20 bg-white px-8 py-4 text-lg font-bold text-primary transition-colors hover:border-primary/40 hover:bg-primary/5"
+                  className="w-full rounded-2xl border-2 border-primary/20 bg-white px-8 py-4 text-center text-base font-bold text-primary transition-colors hover:border-primary/40 hover:bg-primary/5 sm:w-auto md:text-lg"
                 >
                   Comment ca marche ?
                 </a>
@@ -68,7 +68,7 @@ export default function Home() {
             </div>
 
             <div className="flex flex-1 justify-center">
-              <div className="relative -mb-10 md:-mb-16">
+              <div className="relative">
                 <div className="absolute -inset-4 -rotate-3 rounded-[50px] bg-secondary/15 blur-sm" />
                 <div className="absolute -inset-4 rotate-2 rounded-[50px] bg-accent/15 blur-sm" />
                 <div className="relative">
@@ -80,26 +80,26 @@ export default function Home() {
         </section>
 
         {/* ───── FONCTIONNALITES ───── */}
-        <section id="features" className="bg-cream-dark/40 px-6 py-20 md:py-28">
+        <section id="features" className="bg-cream-dark/40 px-4 py-12 md:px-6 md:py-28">
           <div className="mx-auto max-w-6xl">
-            <div className="mb-16 text-center">
-              <span className="mb-3 inline-block rounded-full bg-accent/30 px-4 py-1.5 text-sm font-semibold text-foreground/70">
+            <div className="mb-8 text-center md:mb-16">
+              <span className="mb-2 inline-block rounded-full bg-accent/30 px-3 py-1 text-xs font-semibold text-foreground/70 md:mb-3 md:px-4 md:py-1.5 md:text-sm">
                 Ce qui nous rend uniques
               </span>
-              <h2 className="mb-4 text-3xl font-bold text-foreground md:text-4xl">
+              <h2 className="mb-3 text-2xl font-bold text-foreground md:mb-4 md:text-4xl">
                 On a pense a tout pour toi
               </h2>
-              <p className="mx-auto max-w-xl text-lg text-foreground/60">
+              <p className="mx-auto max-w-xl text-sm text-foreground/60 md:text-lg">
                 Parce que tu merites un espace ou tu te sens vraiment chez toi,
                 on a construit Fimbi autour de ce qui compte le plus.
               </p>
             </div>
 
-            <div className="grid gap-8 md:grid-cols-3">
-              <div className="group rounded-3xl bg-white p-8 shadow-sm transition-shadow hover:shadow-lg">
-                <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-white">
+            <div className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden md:mx-0 md:grid md:grid-cols-3 md:gap-8 md:overflow-visible md:px-0 md:pb-0">
+              <div className="w-[85vw] shrink-0 snap-center rounded-3xl bg-white p-6 shadow-sm transition-shadow hover:shadow-lg md:w-auto md:p-8">
+                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-primary/10 text-primary md:mb-5 md:h-14 md:w-14">
                   <svg
-                    className="h-7 w-7"
+                    className="h-6 w-6 md:h-7 md:w-7"
                     fill="none"
                     viewBox="0 0 24 24"
                     stroke="currentColor"
@@ -112,10 +112,10 @@ export default function Home() {
                     />
                   </svg>
                 </div>
-                <h3 className="mb-3 text-xl font-bold text-foreground">
+                <h3 className="mb-2 text-lg font-bold text-foreground md:mb-3 md:text-xl">
                   Parle de tout, sans tabou
                 </h3>
-                <p className="leading-relaxed text-foreground/60">
+                <p className="text-sm leading-relaxed text-foreground/60 md:text-base">
                   Sante, carriere, maternite, bien-etre, coups de gueule ou
                   coups de coeur... Nos forums sont des espaces ou ta parole
                   compte. Tu poses ta question, tu partages ton vecu, et tu
@@ -123,10 +123,10 @@ export default function Home() {
                 </p>
               </div>
 
-              <div className="group rounded-3xl bg-white p-8 shadow-sm transition-shadow hover:shadow-lg">
-                <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-secondary/20 text-secondary-dark transition-colors group-hover:bg-secondary group-hover:text-white">
+              <div className="w-[85vw] shrink-0 snap-center rounded-3xl bg-white p-6 shadow-sm transition-shadow hover:shadow-lg md:w-auto md:p-8">
+                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-secondary/20 text-secondary-dark md:mb-5 md:h-14 md:w-14">
                   <svg
-                    className="h-7 w-7"
+                    className="h-6 w-6 md:h-7 md:w-7"
                     fill="none"
                     viewBox="0 0 24 24"
                     stroke="currentColor"
@@ -144,10 +144,10 @@ export default function Home() {
                     />
                   </svg>
                 </div>
-                <h3 className="mb-3 text-xl font-bold text-foreground">
+                <h3 className="mb-2 text-lg font-bold text-foreground md:mb-3 md:text-xl">
                   Sors de chez toi, on t&apos;attend
                 </h3>
-                <p className="leading-relaxed text-foreground/60">
+                <p className="text-sm leading-relaxed text-foreground/60 md:text-base">
                   Brunch le dimanche, seance yoga au parc, atelier poterie,
                   rando entre copines... Le radar te montre les activites
                   organisees par des femmes autour de toi. Plus d&apos;excuse pour
@@ -155,10 +155,10 @@ export default function Home() {
                 </p>
               </div>
 
-              <div className="group rounded-3xl bg-white p-8 shadow-sm transition-shadow hover:shadow-lg">
-                <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-accent/30 text-foreground/70 transition-colors group-hover:bg-accent group-hover:text-foreground">
+              <div className="w-[85vw] shrink-0 snap-center rounded-3xl bg-white p-6 shadow-sm transition-shadow hover:shadow-lg md:w-auto md:p-8">
+                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-accent/30 text-foreground/70 md:mb-5 md:h-14 md:w-14">
                   <svg
-                    className="h-7 w-7"
+                    className="h-6 w-6 md:h-7 md:w-7"
                     fill="none"
                     viewBox="0 0 24 24"
                     stroke="currentColor"
@@ -171,10 +171,10 @@ export default function Home() {
                     />
                   </svg>
                 </div>
-                <h3 className="mb-3 text-xl font-bold text-foreground">
+                <h3 className="mb-2 text-lg font-bold text-foreground md:mb-3 md:text-xl">
                   Ici, on sait a qui on parle
                 </h3>
-                <p className="leading-relaxed text-foreground/60">
+                <p className="text-sm leading-relaxed text-foreground/60 md:text-base">
                   Chaque membre passe par une verification (selfie + piece
                   d&apos;identite) avant de rejoindre la communaute. Pas de faux
                   profils, pas de mauvaises surprises. Juste des vraies femmes,
@@ -186,15 +186,15 @@ export default function Home() {
         </section>
 
         {/* ───── SOCIAL PROOF ───── */}
-        <section className="bg-cream px-6 py-20 md:py-28">
+        <section className="bg-cream px-4 py-12 md:px-6 md:py-28">
           <div className="mx-auto max-w-6xl text-center">
-            <h2 className="mb-4 text-3xl font-bold text-foreground md:text-4xl">
+            <h2 className="mb-3 text-2xl font-bold text-foreground md:mb-4 md:text-4xl">
               Elles en parlent mieux que nous
             </h2>
-            <p className="mx-auto mb-12 max-w-xl text-lg text-foreground/60">
+            <p className="mx-auto mb-8 max-w-xl text-sm text-foreground/60 md:mb-12 md:text-lg">
               Des femmes comme toi qui ont ose franchir le pas.
             </p>
-            <div className="grid gap-8 md:grid-cols-3">
+            <div className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden md:mx-0 md:grid md:grid-cols-3 md:gap-8 md:overflow-visible md:px-0 md:pb-0">
               {[
                 {
                   name: "Amina K.",
@@ -214,13 +214,13 @@ export default function Home() {
               ].map((testimonial) => (
                 <div
                   key={testimonial.name}
-                  className="rounded-3xl bg-white p-8 shadow-sm"
+                  className="w-[85vw] shrink-0 snap-center rounded-3xl bg-white p-6 shadow-sm md:w-auto md:p-8"
                 >
-                  <div className="mb-4 flex gap-1">
+                  <div className="mb-3 flex gap-1 md:mb-4">
                     {Array.from({ length: 5 }).map((_, i) => (
                       <svg
                         key={i}
-                        className="h-5 w-5 text-accent"
+                        className="h-4 w-4 text-accent md:h-5 md:w-5"
                         fill="currentColor"
                         viewBox="0 0 20 20"
                       >
@@ -228,12 +228,12 @@ export default function Home() {
                       </svg>
                     ))}
                   </div>
-                  <p className="mb-4 text-left leading-relaxed text-foreground/70">
+                  <p className="mb-3 text-left text-sm leading-relaxed text-foreground/70 md:mb-4 md:text-base">
                     &laquo;&nbsp;{testimonial.text}&nbsp;&raquo;
                   </p>
                   <div className="text-left">
-                    <p className="font-bold text-primary">{testimonial.name}</p>
-                    <p className="text-sm text-foreground/40">{testimonial.city}</p>
+                    <p className="text-sm font-bold text-primary md:text-base">{testimonial.name}</p>
+                    <p className="text-xs text-foreground/40 md:text-sm">{testimonial.city}</p>
                   </div>
                 </div>
               ))}
@@ -244,20 +244,20 @@ export default function Home() {
         {/* ───── INSCRIPTION BETA ───── */}
         <section
           id="beta"
-          className="relative overflow-hidden bg-cream-dark/40 px-6 py-20 md:py-28"
+          className="relative overflow-hidden bg-cream-dark/40 px-4 py-12 md:px-6 md:py-28"
         >
-          <div className="absolute -right-16 top-10 h-64 w-64 rounded-full bg-primary/10 blur-3xl" />
-          <div className="absolute -left-16 bottom-10 h-48 w-48 rounded-full bg-secondary/15 blur-3xl" />
+          <div className="absolute -right-16 top-10 h-48 w-48 rounded-full bg-primary/10 blur-3xl md:h-64 md:w-64" />
+          <div className="absolute -left-16 bottom-10 h-36 w-36 rounded-full bg-secondary/15 blur-3xl md:h-48 md:w-48" />
 
           <div className="relative mx-auto max-w-6xl">
-            <div className="mb-12 text-center">
-              <span className="mb-3 inline-block rounded-full bg-primary/10 px-4 py-1.5 text-sm font-semibold text-primary">
+            <div className="mb-8 text-center md:mb-12">
+              <span className="mb-2 inline-block rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary md:mb-3 md:px-4 md:py-1.5 md:text-sm">
                 On t&apos;a garde une place
               </span>
-              <h2 className="mb-4 text-3xl font-bold text-foreground md:text-4xl">
+              <h2 className="mb-3 text-2xl font-bold text-foreground md:mb-4 md:text-4xl">
                 Sois parmi les premieres
               </h2>
-              <p className="mx-auto max-w-xl text-lg text-foreground/60">
+              <p className="mx-auto max-w-xl text-sm text-foreground/60 md:text-lg">
                 Fimbi est en cours de creation et on veut construire cette
                 communaute avec toi, des le depart. Laisse-nous ton prenom et
                 ton email, on te previent des que c&apos;est pret.
@@ -268,8 +268,8 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="border-t border-primary/10 bg-cream px-6 py-10">
-        <div className="mx-auto flex max-w-6xl flex-col items-center gap-4 text-center">
+      <footer className="border-t border-primary/10 bg-cream px-4 py-8 md:px-6 md:py-10">
+        <div className="mx-auto flex max-w-6xl flex-col items-center gap-3 text-center md:gap-4">
           <div className="flex items-center gap-2">
             <Image
               src="/assets/images/Logo%20fimbi.png"
@@ -282,7 +282,7 @@ export default function Home() {
               Fimbi
             </span>
           </div>
-          <p className="text-sm text-foreground/50">
+          <p className="text-xs text-foreground/50 md:text-sm">
             &copy; 2025 Fimbi. Tous droits reserves. Fait avec le coeur, pour
             nous toutes.
           </p>

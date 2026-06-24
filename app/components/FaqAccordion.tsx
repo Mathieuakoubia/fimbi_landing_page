@@ -43,11 +43,11 @@ export default function FloatingFaq() {
       <button
         type="button"
         onClick={() => setIsOpen(true)}
-        className="fixed right-5 bottom-6 z-40 flex h-14 w-14 cursor-pointer items-center justify-center rounded-full bg-primary text-white shadow-lg transition-transform hover:scale-110 hover:bg-primary-dark md:h-16 md:w-16"
+        className="fixed bottom-6 right-6 z-40 flex h-14 w-14 cursor-pointer items-center justify-center rounded-full bg-primary text-white shadow-lg transition-transform hover:scale-110 hover:bg-primary-dark"
         aria-label="Ouvrir la FAQ"
       >
         <svg
-          className="h-7 w-7 md:h-8 md:w-8"
+          className="h-7 w-7"
           fill="none"
           viewBox="0 0 24 24"
           stroke="currentColor"
@@ -70,17 +70,17 @@ export default function FloatingFaq() {
       )}
 
       <aside
-        className={`fixed top-0 right-0 z-50 flex h-full w-full max-w-lg flex-col bg-cream shadow-2xl transition-transform duration-300 ease-in-out ${
+        className={`fixed top-0 right-0 z-50 flex h-full w-full flex-col bg-cream shadow-2xl transition-transform duration-300 ease-in-out md:max-w-lg ${
           isOpen ? "translate-x-0" : "translate-x-full"
         }`}
         aria-label="FAQ"
       >
-        <div className="flex items-center justify-between border-b border-primary/10 px-6 py-5">
+        <div className="flex items-center justify-between border-b border-primary/10 px-4 py-4 md:px-6 md:py-5">
           <div>
-            <h2 className="text-xl font-bold text-foreground">
+            <h2 className="text-lg font-bold text-foreground md:text-xl">
               On te dit tout
             </h2>
-            <p className="text-sm text-foreground/50">
+            <p className="text-xs text-foreground/50 md:text-sm">
               Les questions qu&apos;on nous pose le plus
             </p>
           </div>
@@ -106,8 +106,8 @@ export default function FloatingFaq() {
           </button>
         </div>
 
-        <div className="flex-1 overflow-y-auto px-6 py-6">
-          <div className="space-y-4">
+        <div className="flex-1 overflow-y-auto px-4 py-4 md:px-6 md:py-6">
+          <div className="space-y-3 md:space-y-4">
             {faqData.map((item, index) => {
               const isItemOpen = openIndex === index;
               return (
@@ -118,10 +118,10 @@ export default function FloatingFaq() {
                   <button
                     type="button"
                     onClick={() => toggle(index)}
-                    className="flex w-full cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left"
+                    className="flex w-full cursor-pointer items-center justify-between gap-3 px-4 py-3.5 text-left md:gap-4 md:px-5 md:py-4"
                     aria-expanded={isItemOpen}
                   >
-                    <span className="text-base font-semibold text-foreground">
+                    <span className="text-sm font-semibold text-foreground md:text-base">
                       {item.question}
                     </span>
                     <svg
@@ -148,7 +148,7 @@ export default function FloatingFaq() {
                     }`}
                   >
                     <div className="overflow-hidden">
-                      <p className="px-5 pb-4 text-sm leading-relaxed text-foreground/70">
+                      <p className="px-4 pb-3.5 text-xs leading-relaxed text-foreground/70 md:px-5 md:pb-4 md:text-sm">
                         {item.answer}
                       </p>
                     </div>
@@ -159,8 +159,8 @@ export default function FloatingFaq() {
           </div>
         </div>
 
-        <div className="border-t border-primary/10 px-6 py-4 text-center">
-          <p className="text-sm text-foreground/50">
+        <div className="border-t border-primary/10 px-4 py-3 text-center md:px-6 md:py-4">
+          <p className="text-xs text-foreground/50 md:text-sm">
             T&apos;as encore une question ?{" "}
             <a
               href="#beta"
