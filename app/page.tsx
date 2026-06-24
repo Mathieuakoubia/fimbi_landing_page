@@ -41,8 +41,8 @@ export default function Home() {
                 Un espace entre nous, rien que pour nous
               </span>
               <h1 className="mb-6 text-4xl font-bold leading-tight tracking-tight text-foreground md:text-5xl lg:text-6xl">
-                Retrouve ta <span className="text-primary">tribu</span>,{" "}
-                celle qui te comprend vraiment.
+                Retrouve ton <span className="text-primary">cercle</span>,{" "}
+                celui qui te comprend vraiment.
               </h1>
               <p className="mb-8 max-w-lg text-lg leading-relaxed text-foreground/70 md:text-xl">
                 On a toutes eu ce moment ou on cherche une amie, un conseil,
