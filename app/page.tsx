@@ -38,18 +38,18 @@ export default function Home() {
           <div className="relative mx-auto flex max-w-6xl flex-col items-center gap-8 lg:flex-row lg:gap-16">
             <div className="flex-1 text-center lg:text-left">
               <span className="mb-3 inline-block rounded-full bg-secondary/20 px-3 py-1 text-xs font-semibold text-secondary-dark md:mb-4 md:px-4 md:py-1.5 md:text-sm">
-                Un espace entre nous, rien que pour nous
+                Par les femmes, pour toutes les femmes
               </span>
               <h1 className="mb-4 text-3xl font-bold leading-tight tracking-tight text-foreground md:mb-6 md:text-5xl lg:text-6xl">
                 Retrouve ton <span className="text-primary">cercle</span>,{" "}
                 celui qui te comprend vraiment.
               </h1>
               <p className="mb-6 text-base leading-relaxed text-foreground/70 md:mb-8 md:max-w-lg md:text-xl">
-                On a toutes eu ce moment ou on cherche une amie, un conseil,
-                une sortie... sans savoir vers qui se tourner. Fimbi, c&apos;est
-                cet endroit safe ou tu peux etre toi-meme, rencontrer des
-                femmes qui te ressemblent et tisser des liens vrais. Ici, pas de
-                jugement, pas de masque.
+                On a toutes connu ce moment ou on cherche une amie, un conseil,
+                une sortie... et on sait pas vers qui se tourner. Fimbi c&apos;est
+                notre espace, 100&nbsp;% entre femmes, ou chacune peut etre
+                elle-meme. On se retrouve, on se comprend, on cree des vrais
+                liens. Pas de jugement, pas de filtre, juste nous.
               </p>
               <div className="flex flex-col gap-3 sm:flex-row sm:justify-center lg:justify-start">
                 <a
@@ -79,6 +79,74 @@ export default function Home() {
           </div>
         </section>
 
+        {/* ───── POUR TOUTES LES FEMMES ───── */}
+        <section className="bg-cream px-4 py-12 md:px-6 md:py-20">
+          <div className="mx-auto max-w-4xl text-center">
+            <h2 className="mb-4 text-2xl font-bold text-foreground md:mb-6 md:text-4xl">
+              Un espace cree pour <span className="text-primary">toutes</span> les femmes
+            </h2>
+            <p className="mx-auto mb-8 max-w-2xl text-sm leading-relaxed text-foreground/70 md:mb-12 md:text-lg">
+              Que tu sois etudiante, maman, entrepreneure, salariee, en
+              reconversion ou retraitee. Que tu viennes de Paris, de Dakar ou
+              de Bruxelles. Fimbi c&apos;est pour toi. Personne ici va te
+              demander de rentrer dans une case. On te fait de la place, telle
+              que tu es.
+            </p>
+            <div className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-6">
+              {[
+                {
+                  icon: (
+                    <svg className="h-6 w-6 md:h-7 md:w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M4.26 10.147a60.438 60.438 0 00-.491 6.347A48.62 48.62 0 0112 20.904a48.62 48.62 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.636 50.636 0 00-2.658-.813A59.906 59.906 0 0112 3.493a59.903 59.903 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0112 13.489a50.702 50.702 0 017.74-3.342" />
+                    </svg>
+                  ),
+                  label: "Etudiantes",
+                },
+                {
+                  icon: (
+                    <svg className="h-6 w-6 md:h-7 md:w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                    </svg>
+                  ),
+                  label: "Mamans",
+                },
+                {
+                  icon: (
+                    <svg className="h-6 w-6 md:h-7 md:w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 3v11.25A2.25 2.25 0 006 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0118 16.5h-2.25m-7.5 0h7.5m-7.5 0l-1 3m8.5-3l1 3m0 0l.5 1.5m-.5-1.5h-9.5m0 0l-.5 1.5M9 11.25v1.5M12 9v3.75m3-6v6" />
+                    </svg>
+                  ),
+                  label: "Entrepreneures",
+                },
+                {
+                  icon: (
+                    <svg className="h-6 w-6 md:h-7 md:w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M12.75 3.03v.568c0 .334.148.65.405.864l1.068.89c.442.369.535 1.01.216 1.49l-.51.766a2.25 2.25 0 01-1.161.886l-.143.048a1.107 1.107 0 00-.57 1.664c.369.555.169 1.307-.427 1.605L9 13.125l.423 1.059a.956.956 0 01-1.652.928l-.679-.906a1.125 1.125 0 00-1.906.172L4.5 15.75l-.612.153M12.75 3.031a9 9 0 00-8.862 12.872M12.75 3.031a9 9 0 016.69 14.036m0 0l-.177-.529A2.25 2.25 0 0017.128 15H16.5l-.324-.324a1.453 1.453 0 00-2.328.377l-.036.073a1.586 1.586 0 01-.982.816l-.99.282c-.55.157-.894.702-.8 1.267l.073.438a2.25 2.25 0 01-1.228 2.446L10.5 21l-.652-.174a3 3 0 01-.888-.397" />
+                    </svg>
+                  ),
+                  label: "D'ici et d'ailleurs",
+                },
+              ].map((item) => (
+                <div
+                  key={item.label}
+                  className="flex flex-col items-center gap-2 rounded-2xl bg-white p-4 shadow-sm md:gap-3 md:p-6"
+                >
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary md:h-14 md:w-14">
+                    {item.icon}
+                  </div>
+                  <span className="text-xs font-bold text-foreground md:text-sm">
+                    {item.label}
+                  </span>
+                </div>
+              ))}
+            </div>
+            <p className="mx-auto mt-6 max-w-md text-xs leading-relaxed text-foreground/50 md:mt-8 md:text-sm">
+              Toutes les femmes sont les bienvenues. Ton histoire, ton origine,
+              ton parcours, tout ca fait partie de toi. Et ta place est ici.
+            </p>
+          </div>
+        </section>
+
         {/* ───── FONCTIONNALITES ───── */}
         <section id="features" className="bg-cream-dark/40 px-4 py-12 md:px-6 md:py-28">
           <div className="mx-auto max-w-6xl">
@@ -90,8 +158,8 @@ export default function Home() {
                 On a pense a tout pour toi
               </h2>
               <p className="mx-auto max-w-xl text-sm text-foreground/60 md:text-lg">
-                Parce que tu merites un espace ou tu te sens vraiment chez toi,
-                on a construit Fimbi autour de ce qui compte le plus.
+                On voulait un endroit ou on se sent vraiment chez nous.
+                Alors on l&apos;a construit.
               </p>
             </div>
 
@@ -117,9 +185,8 @@ export default function Home() {
                 </h3>
                 <p className="text-sm leading-relaxed text-foreground/60 md:text-base">
                   Sante, carriere, maternite, bien-etre, coups de gueule ou
-                  coups de coeur... Nos forums sont des espaces ou ta parole
-                  compte. Tu poses ta question, tu partages ton vecu, et tu
-                  trouves des soeurs qui comprennent.
+                  coups de coeur... Tu poses ta question, tu racontes ton vecu,
+                  et y a toujours une soeur qui comprend. C&apos;est ca Fimbi.
                 </p>
               </div>
 
@@ -148,10 +215,9 @@ export default function Home() {
                   Sors de chez toi, on t&apos;attend
                 </h3>
                 <p className="text-sm leading-relaxed text-foreground/60 md:text-base">
-                  Brunch le dimanche, seance yoga au parc, atelier poterie,
-                  rando entre copines... Le radar te montre les activites
-                  organisees par des femmes autour de toi. Plus d&apos;excuse pour
-                  rester seule sur le canape.
+                  Brunch le dimanche, yoga au parc, atelier poterie, rando
+                  entre copines... Le radar te montre ce qui se passe autour de
+                  toi, organise par des femmes comme nous. Allez, on sort.
                 </p>
               </div>
 
@@ -175,10 +241,10 @@ export default function Home() {
                   Ici, on sait a qui on parle
                 </h3>
                 <p className="text-sm leading-relaxed text-foreground/60 md:text-base">
-                  Chaque membre passe par une verification (selfie + piece
-                  d&apos;identite) avant de rejoindre la communaute. Pas de faux
-                  profils, pas de mauvaises surprises. Juste des vraies femmes,
-                  des vraies conversations.
+                  Chaque membre est verifiee (selfie + piece d&apos;identite)
+                  avant de nous rejoindre. Pas de faux profils, pas de
+                  mauvaises surprises. Que des vraies femmes et des vraies
+                  conversations.
                 </p>
               </div>
             </div>
@@ -192,7 +258,7 @@ export default function Home() {
               Elles en parlent mieux que nous
             </h2>
             <p className="mx-auto mb-8 max-w-xl text-sm text-foreground/60 md:mb-12 md:text-lg">
-              Des femmes comme toi qui ont ose franchir le pas.
+              Des femmes comme toi qui ont tente le coup. Et qui ne regrettent pas.
             </p>
             <div className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden md:mx-0 md:grid md:grid-cols-3 md:gap-8 md:overflow-visible md:px-0 md:pb-0">
               {[
@@ -258,9 +324,9 @@ export default function Home() {
                 Sois parmi les premieres
               </h2>
               <p className="mx-auto max-w-xl text-sm text-foreground/60 md:text-lg">
-                Fimbi est en cours de creation et on veut construire cette
-                communaute avec toi, des le depart. Laisse-nous ton prenom et
-                ton email, on te previent des que c&apos;est pret.
+                Fimbi est en train de se construire et on veut le faire avec
+                toi, des le debut. Laisse ton prenom et ton email, on
+                t&apos;ecrit des que c&apos;est pret.
               </p>
             </div>
             <BetaSignupForm />
