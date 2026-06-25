@@ -8,18 +8,13 @@ export default function Home() {
     <>
       <header className="sticky top-0 z-30 border-b border-primary/10 bg-cream/80 backdrop-blur-md">
         <nav className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 md:px-6 md:py-4">
-          <div className="flex items-center gap-2 md:gap-3">
-            <Image
-              src="/assets/images/Logo%20fimbi.png"
-              alt="Fimbi logo"
-              width={32}
-              height={32}
-              className="rounded-lg md:h-10 md:w-10 md:rounded-xl"
-            />
-            <span className="font-heading text-lg font-bold text-primary md:text-xl">
-              Fimbi
-            </span>
-          </div>
+          <Image
+            src="/assets/images/Logo%20fimbi.png"
+            alt="Fimbi"
+            width={44}
+            height={44}
+            className="rounded-xl md:h-12 md:w-12"
+          />
           <a
             href="#beta"
             className="rounded-xl bg-primary px-4 py-2 text-xs font-bold text-white shadow-sm transition-colors hover:bg-primary-dark md:rounded-2xl md:px-6 md:py-2.5 md:text-sm"
@@ -31,18 +26,14 @@ export default function Home() {
 
       <main className="flex-1">
         {/* ───── HERO ───── */}
-        <section className="relative overflow-hidden bg-cream px-4 pb-12 pt-10 md:px-6 md:pb-28 md:pt-24">
-          <div className="absolute -right-20 -top-20 h-48 w-48 rounded-full bg-secondary/20 blur-3xl md:h-72 md:w-72" />
-          <div className="absolute -bottom-10 -left-10 h-40 w-40 rounded-full bg-accent/30 blur-3xl md:h-56 md:w-56" />
-
-          <div className="relative mx-auto flex max-w-6xl flex-col items-center gap-8 lg:flex-row lg:gap-16">
+        <section className="bg-cream px-4 pb-12 pt-10 md:px-6 md:pb-28 md:pt-24">
+          <div className="mx-auto flex max-w-6xl flex-col items-center gap-8 lg:flex-row lg:gap-16">
             <div className="flex-1 text-center lg:text-left">
-              <span className="mb-3 inline-block rounded-full bg-secondary/20 px-3 py-1 text-xs font-semibold text-secondary-dark md:mb-4 md:px-4 md:py-1.5 md:text-sm">
+              <span className="mb-3 inline-block text-xs font-semibold text-secondary-dark md:mb-4 md:text-sm">
                 Par les femmes, pour toutes les femmes
               </span>
               <h1 className="mb-4 text-3xl font-bold leading-tight tracking-tight text-foreground md:mb-6 md:text-5xl lg:text-6xl">
-                Retrouve ton <span className="text-primary">cercle</span>,{" "}
-                celui qui te comprend vraiment.
+                Retrouve ton <span className="text-primary">cercle</span>, celui qui te comprend vraiment.
               </h1>
               <p className="mb-6 text-base leading-relaxed text-foreground/70 md:mb-8 md:max-w-lg md:text-xl">
                 On a toutes connu ce moment ou on cherche une amie, un conseil,
@@ -68,13 +59,7 @@ export default function Home() {
             </div>
 
             <div className="flex flex-1 justify-center">
-              <div className="relative">
-                <div className="absolute -inset-4 -rotate-3 rounded-[50px] bg-secondary/15 blur-sm" />
-                <div className="absolute -inset-4 rotate-2 rounded-[50px] bg-accent/15 blur-sm" />
-                <div className="relative">
-                  <PhoneMockup />
-                </div>
-              </div>
+              <PhoneMockup />
             </div>
           </div>
         </section>
@@ -82,8 +67,8 @@ export default function Home() {
         {/* ───── POUR TOUTES LES FEMMES ───── */}
         <section className="bg-cream px-4 py-12 md:px-6 md:py-20">
           <div className="mx-auto max-w-4xl text-center">
-            <h2 className="mb-4 text-2xl font-bold text-foreground md:mb-6 md:text-4xl">
-              Un espace cree pour <span className="text-primary">toutes</span> les femmes
+            <h2 className="mb-4 text-2xl font-bold text-primary md:mb-6 md:text-4xl">
+              Un espace cree pour toutes les femmes
             </h2>
             <p className="mx-auto mb-8 max-w-2xl text-sm leading-relaxed text-foreground/70 md:mb-12 md:text-lg">
               Que tu sois etudiante, maman, entrepreneure, salariee, en
@@ -131,7 +116,7 @@ export default function Home() {
                   key={item.label}
                   className="flex flex-col items-center gap-2 rounded-2xl bg-white p-4 shadow-sm md:gap-3 md:p-6"
                 >
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary md:h-14 md:w-14">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl text-foreground/70 md:h-14 md:w-14">
                     {item.icon}
                   </div>
                   <span className="text-xs font-bold text-foreground md:text-sm">
@@ -151,10 +136,10 @@ export default function Home() {
         <section id="features" className="bg-cream-dark/40 px-4 py-12 md:px-6 md:py-28">
           <div className="mx-auto max-w-6xl">
             <div className="mb-8 text-center md:mb-16">
-              <span className="mb-2 inline-block rounded-full bg-accent/30 px-3 py-1 text-xs font-semibold text-foreground/70 md:mb-3 md:px-4 md:py-1.5 md:text-sm">
+              <span className="mb-2 inline-block text-xs font-semibold text-primary md:mb-3 md:text-sm">
                 Ce qui nous rend uniques
               </span>
-              <h2 className="mb-3 text-2xl font-bold text-foreground md:mb-4 md:text-4xl">
+              <h2 className="mb-3 text-2xl font-bold text-primary md:mb-4 md:text-4xl">
                 On a pense a tout pour toi
               </h2>
               <p className="mx-auto max-w-xl text-sm text-foreground/60 md:text-lg">
@@ -165,7 +150,7 @@ export default function Home() {
 
             <div className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden md:mx-0 md:grid md:grid-cols-3 md:gap-8 md:overflow-visible md:px-0 md:pb-0">
               <div className="w-[85vw] shrink-0 snap-center rounded-3xl bg-white p-6 shadow-sm transition-shadow hover:shadow-lg md:w-auto md:p-8">
-                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-primary/10 text-primary md:mb-5 md:h-14 md:w-14">
+                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl text-foreground/70 md:mb-5 md:h-14 md:w-14">
                   <svg
                     className="h-6 w-6 md:h-7 md:w-7"
                     fill="none"
@@ -191,7 +176,7 @@ export default function Home() {
               </div>
 
               <div className="w-[85vw] shrink-0 snap-center rounded-3xl bg-white p-6 shadow-sm transition-shadow hover:shadow-lg md:w-auto md:p-8">
-                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-secondary/20 text-secondary-dark md:mb-5 md:h-14 md:w-14">
+                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl text-foreground/70 md:mb-5 md:h-14 md:w-14">
                   <svg
                     className="h-6 w-6 md:h-7 md:w-7"
                     fill="none"
@@ -222,7 +207,7 @@ export default function Home() {
               </div>
 
               <div className="w-[85vw] shrink-0 snap-center rounded-3xl bg-white p-6 shadow-sm transition-shadow hover:shadow-lg md:w-auto md:p-8">
-                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-accent/30 text-foreground/70 md:mb-5 md:h-14 md:w-14">
+                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl text-foreground/70 md:mb-5 md:h-14 md:w-14">
                   <svg
                     className="h-6 w-6 md:h-7 md:w-7"
                     fill="none"
@@ -254,7 +239,7 @@ export default function Home() {
         {/* ───── SOCIAL PROOF ───── */}
         <section className="bg-cream px-4 py-12 md:px-6 md:py-28">
           <div className="mx-auto max-w-6xl text-center">
-            <h2 className="mb-3 text-2xl font-bold text-foreground md:mb-4 md:text-4xl">
+            <h2 className="mb-3 text-2xl font-bold text-primary md:mb-4 md:text-4xl">
               Elles en parlent mieux que nous
             </h2>
             <p className="mx-auto mb-8 max-w-xl text-sm text-foreground/60 md:mb-12 md:text-lg">
@@ -265,17 +250,17 @@ export default function Home() {
                 {
                   name: "Amina K.",
                   city: "Paris",
-                  text: "Je me suis inscrite un dimanche soir, un peu par curiosite. Le lundi matin j’avais deja recu trois messages adorables. Ca faisait longtemps que je ne m’etais pas sentie aussi accueillie quelque part.",
+                  text: "Je me suis inscrite un dimanche soir, un peu par curiosite. Le lundi matin j'avais deja recu trois messages adorables. Ca faisait longtemps que je ne m'etais pas sentie aussi accueillie quelque part.",
                 },
                 {
                   name: "Sophie L.",
                   city: "Lyon",
-                  text: "Grace au radar j’ai trouve un groupe de yoga a 10 minutes de chez moi. Aujourd’hui ces filles sont devenues mes amies. On se voit chaque semaine et on s’envoie des vocaux tous les jours.",
+                  text: "Grace au radar j'ai trouve un groupe de yoga a 10 minutes de chez moi. Aujourd'hui ces filles sont devenues mes amies. On se voit chaque semaine et on s'envoie des vocaux tous les jours.",
                 },
                 {
                   name: "Fatou D.",
                   city: "Bordeaux",
-                  text: "Ce qui m’a convaincue c’est la verification. Quand tu sais que chaque profil est reel, tu te livres plus facilement. J’ai enfin un espace ou je peux etre vraiment moi.",
+                  text: "Ce qui m'a convaincue c'est la verification. Quand tu sais que chaque profil est reel, tu te livres plus facilement. J'ai enfin un espace ou je peux etre vraiment moi.",
                 },
               ].map((testimonial) => (
                 <div
@@ -298,7 +283,7 @@ export default function Home() {
                     &laquo;&nbsp;{testimonial.text}&nbsp;&raquo;
                   </p>
                   <div className="text-left">
-                    <p className="text-sm font-bold text-primary md:text-base">{testimonial.name}</p>
+                    <p className="text-sm font-bold text-foreground md:text-base">{testimonial.name}</p>
                     <p className="text-xs text-foreground/40 md:text-sm">{testimonial.city}</p>
                   </div>
                 </div>
@@ -310,17 +295,14 @@ export default function Home() {
         {/* ───── INSCRIPTION BETA ───── */}
         <section
           id="beta"
-          className="relative overflow-hidden bg-cream-dark/40 px-4 py-12 md:px-6 md:py-28"
+          className="bg-cream-dark/40 px-4 py-12 md:px-6 md:py-28"
         >
-          <div className="absolute -right-16 top-10 h-48 w-48 rounded-full bg-primary/10 blur-3xl md:h-64 md:w-64" />
-          <div className="absolute -left-16 bottom-10 h-36 w-36 rounded-full bg-secondary/15 blur-3xl md:h-48 md:w-48" />
-
-          <div className="relative mx-auto max-w-6xl">
+          <div className="mx-auto max-w-6xl">
             <div className="mb-8 text-center md:mb-12">
-              <span className="mb-2 inline-block rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary md:mb-3 md:px-4 md:py-1.5 md:text-sm">
+              <span className="mb-2 inline-block text-xs font-semibold text-primary md:mb-3 md:text-sm">
                 On t&apos;a garde une place
               </span>
-              <h2 className="mb-3 text-2xl font-bold text-foreground md:mb-4 md:text-4xl">
+              <h2 className="mb-3 text-2xl font-bold text-primary md:mb-4 md:text-4xl">
                 Sois parmi les premieres
               </h2>
               <p className="mx-auto max-w-xl text-sm text-foreground/60 md:text-lg">
@@ -336,18 +318,13 @@ export default function Home() {
 
       <footer className="border-t border-primary/10 bg-cream px-4 py-8 md:px-6 md:py-10">
         <div className="mx-auto flex max-w-6xl flex-col items-center gap-3 text-center md:gap-4">
-          <div className="flex items-center gap-2">
-            <Image
-              src="/assets/images/Logo%20fimbi.png"
-              alt="Fimbi logo"
-              width={28}
-              height={28}
-              className="rounded-lg"
-            />
-            <span className="font-heading text-lg font-bold text-primary">
-              Fimbi
-            </span>
-          </div>
+          <Image
+            src="/assets/images/Logo%20fimbi.png"
+            alt="Fimbi"
+            width={32}
+            height={32}
+            className="rounded-lg"
+          />
           <p className="text-xs text-foreground/50 md:text-sm">
             &copy; 2025 Fimbi. Tous droits reserves. Fait avec le coeur, pour
             nous toutes.
